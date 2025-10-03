@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.control.Button?>
+<BorderPane fx:id="borderPane" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.gc03.Client.Views.GUI.Controllers.LobbySceneController" prefHeight="800.0" prefWidth="1200.0" styleClass="background-pane-lobby" stylesheets="@style.css">
+    <center>
+        <VBox fx:id="playerListBox" alignment="CENTER_RIGHT" spacing="30.0" BorderPane.alignment="CENTER" translateY="80.0" translateX="-300.0" >
+            <Label fx:id="headerLabel" styleClass="playerLabelLobby" text="Connected players:" />
+                <Label styleClass="playerLabelLobby" fx:id="playerLabel1" text="Slot 1: Vuoto"/>
+                <Label styleClass="playerLabelLobby" fx:id="playerLabel2" text="Slot 2: Vuoto" />
+                <Label styleClass="playerLabelLobby" fx:id="playerLabel3" text="Slot 3: Vuoto" />
+                <Label styleClass="playerLabelLobby" fx:id="playerLabel4" text="Slot 4: Vuoto" />
+            <padding>
+                <Insets top="10.0" right="20.0" bottom="20.0" left="20.0" />
+            </padding>
+        </VBox>
+    </center>
+    <!--Error Popup Overlay-->
+    <StackPane fx:id="errorPopup" visible="false" styleClass="errorPopup">
+        <VBox fx:id="errorPopupPanel" alignment="CENTER" spacing="20" styleClass="errorPopupPanel">
+            <Label fx:id="errorTitleLabel" text="Error" styleClass="errorTileLabel"/>
+            <Label fx:id="errorMessageLabel" text="Galaxy Error!" styleClass="errorMessageLabel"/>
+            <Button fx:id="errorButton" text="OK" onAction="#hideErrorPopup" styleClass="errorButton"/>
+        </VBox>
+    </StackPane>
+    <!--Info Popup Overlay-->
+    <StackPane fx:id="infoPopup" visible="false" styleClass="infoPopup">
+        <VBox fx:id="infoPopupPanel" alignment="CENTER" spacing="20" styleClass="infoPopupPanel">
+            <Label fx:id="infoTitleLabel" text="Error" styleClass="infoTileLabel"/>
+            <Label fx:id="infoMessageLabel" text="Galaxy Error!" styleClass="infoMessageLabel"/>
+            <Button fx:id="infoButton" text="OK" onAction="#hideInfoPopup" styleClass="infoButton"/>
+        </VBox>
+    </StackPane>
+</BorderPane>

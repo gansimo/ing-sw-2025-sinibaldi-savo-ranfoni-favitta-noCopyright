@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="JavadocGenerationManager">
+    <option name="OUTPUT_DIRECTORY" value="$PROJECT_DIR$/deriverables/javadoc" />
+    <option name="OTHER_OPTIONS" value="--module-path /Users/giorgiasavo/.m2/repository/org/openjfx/javafx-base/21.0.6/javafx-base-21.0.6.jar:/Users/giorgiasavo/.m2/repository/org/openjfx/javafx-base/21.0.6/javafx-base-21.0.6-mac-aarch64.jar:/Users/giorgiasavo/.m2/repository/org/openjfx/javafx-graphics/21.0.6/javafx-graphics-21.0.6.jar:/Users/giorgiasavo/.m2/repository/org/openjfx/javafx-graphics/21.0.6/javafx-graphics-21.0.6-mac-aarch64.jar:/Users/giorgiasavo/.m2/repository/org/openjfx/javafx-controls/21.0.6/javafx-controls-21.0.6.jar:/Users/giorgiasavo/.m2/repository/org/openjfx/javafx-controls/21.0.6/javafx-controls-21.0.6-mac-aarch64.jar:/Users/giorgiasavo/.m2/repository/org/openjfx/javafx-fxml/21.0.6/javafx-fxml-21.0.6.jar:/Users/giorgiasavo/.m2/repository/org/openjfx/javafx-fxml/21.0.6/javafx-fxml-21.0.6-mac-aarch64.jar:/Users/giorgiasavo/.m2/repository/org/controlsfx/controlsfx/11.2.1/controlsfx-11.2.1.jar:/Users/giorgiasavo/.m2/repository/org/json/json/20250107/json-20250107.jar:/Users/giorgiasavo/.m2/repository/com/google/code/gson/gson/2.9.0/gson-2.9.0.jar:/Users/giorgiasavo/.m2/repository/org/fusesource/jansi/jansi/2.4.0/jansi-2.4.0.jar:/Users/giorgiasavo/.m2/repository/org/jline/jline/3.30.0/jline-3.30.0.jar --add-modules javafx.base,javafx.graphics,javafx.controls,javafx.fxml,org.controlsfx.controls,org.json,com.google.gson,org.fusesource.jansi,org.jline " />
+    <option name="OPTION_INCLUDE_LIBS" value="true" />
+  </component>
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/pom.xml" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_23" default="true" project-jdk-name="liberica-full-23" project-jdk-type="JavaSDK" />
+</project>
